@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "zword": {
+      "args": [
+        "--store",
+        "C:\\Users\\acern\\zword\\store",
+        "--import-root",
+        "C:\\Users\\acern\\zword\\samples",
+        "--tools",
+        "compact"
+      ],
+      "command": "C:\\Users\\acern\\AppData\\Local\\Programs\\zword\\zword-mcp.exe",
+      "type": "stdio"
+    }
+  }
+}
